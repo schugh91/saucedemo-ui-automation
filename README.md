@@ -104,7 +104,7 @@ SauceDemo_UI_Automation
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/saucedemo-ui-automation.git
+git clone https://github.com/schugh91/saucedemo-ui-automation.git
 ```
 
 Navigate to the project
